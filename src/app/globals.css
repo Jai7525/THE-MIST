@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-porcelain: #F4F0E9;
+  --color-obsidian: #171715;
+  --color-oxblood: #4A1725;
+  --color-champagne: #B7A07A;
+  --color-stone: #CFC9BF;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-manrope), "Manrope", system-ui, sans-serif;
+}
+
+:root {
+  /* MOTION_SPEC.md — Approved Motion Tokens */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-mask: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-ui: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-linear: cubic-bezier(0, 0, 1, 1);
+
+  --dur-instant: 150ms;
+  --dur-ui: 320ms;
+  --dur-editorial: 750ms;
+  --dur-cinematic: 1100ms;
+
+  --stagger-tight: 50ms;
+  --stagger-grid: 80ms;
+}
+
+html {
+  background-color: #F4F0E9;
+  color: #171715;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes offer-marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-33.3333%, 0, 0);
+  }
+}
+
+.offer-marquee-track {
+  animation: offer-marquee-scroll 26s linear infinite;
+  will-change: transform;
+}
+
+.group:hover .offer-marquee-track,
+.group:focus-within .offer-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
