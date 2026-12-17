@@ -119,18 +119,18 @@ export function HeroSection({ data }: HeroSectionProps) {
             {subheadline}
           </p>
 
-          <div data-hero-line data-hero-fade className="mt-8 flex flex-wrap gap-4">
+          <div data-hero-line data-hero-fade className="mt-6 flex flex-wrap items-center gap-2.5 sm:mt-8 sm:gap-4">
             <button
               type="button"
               onClick={() => scrollToSection("runway-showroom")}
-              className="bg-obsidian px-7 py-3.5 font-sans text-xs uppercase tracking-[0.2em] text-porcelain transition-colors duration-[var(--dur-instant)] hover:bg-oxblood"
+              className="whitespace-nowrap bg-obsidian px-4 py-3 font-sans text-[10.5px] uppercase tracking-[0.12em] text-porcelain transition-colors duration-[var(--dur-instant)] hover:bg-oxblood sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[0.2em]"
             >
               {ctaLabel}
             </button>
             <button
               type="button"
               onClick={() => scrollToSection("popular-picks")}
-              className="border border-obsidian px-7 py-3.5 font-sans text-xs uppercase tracking-[0.2em] text-obsidian transition-colors duration-[var(--dur-instant)] hover:bg-obsidian hover:text-porcelain"
+              className="whitespace-nowrap border border-obsidian px-4 py-3 font-sans text-[10.5px] uppercase tracking-[0.12em] text-obsidian transition-colors duration-[var(--dur-instant)] hover:bg-obsidian hover:text-porcelain sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[0.2em]"
             >
               Shop Drop
             </button>
